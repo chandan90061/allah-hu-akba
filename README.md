@@ -1,0 +1,2 @@
+# allah-hu-akba
+bhoom
